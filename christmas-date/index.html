@@ -53,6 +53,6 @@ const snow=document.querySelector('.snow');for(let i=0;i<38;i++){const f=documen
 const cover=document.getElementById('cover'),card=document.getElementById('card');let opened=false;function reveal(){if(opened)return;opened=true;cover.classList.add('opening');setTimeout(()=>{cover.hidden=true;card.hidden=false;card.focus({preventScroll:true})},matchMedia('(prefers-reduced-motion: reduce)').matches?0:850)}document.getElementById('envelope').addEventListener('click',reveal);document.getElementById('open').addEventListener('click',reveal);
 
 const yes=document.getElementById('yes'),no=document.getElementById('no'),reply=document.getElementById('reply');
-function respond(accepted){yes.setAttribute('aria-pressed',String(accepted));no.setAttribute('aria-pressed',String(!accepted));reply.textContent=accepted?'Yayyy! Text me so we can plan the time.':'No worries! We can plan another day.';reply.hidden=false;}
+function respond(accepted){yes.setAttribute('aria-pressed',String(accepted));no.setAttribute('aria-pressed',String(!accepted));reply.textContent=accepted?'Yay! I was thinking sometime around 5pm!':'No worries! We can plan another day.';reply.hidden=false;}
 yes.addEventListener('click',()=>respond(true));no.addEventListener('click',()=>respond(false));
 </script></body></html>
