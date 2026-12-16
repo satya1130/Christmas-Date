@@ -10,10 +10,27 @@ main{width:min(100%,430px);position:relative;z-index:1}.cover{padding:20px 0 0;a
 .opening .flap{transform:rotateX(180deg);z-index:0}.opening .letter{transform:translateY(-58%)}.opening .seal{opacity:0}.tap{font:600 .9rem/1 system-ui,sans-serif;border:1px solid #f2d59c83;color:#f8dfaf;background:transparent;padding:13px 23px;border-radius:30px;cursor:pointer;transition:background .2s}.tap:hover,.tap:focus-visible{background:#f2d59c20}.opening .tap{opacity:0}
 .card{position:relative;margin:auto;background:#fff2dc;color:#3d3028;padding:38px 24px 30px;border-radius:4px;box-shadow:0 0 0 5px #c8b07e48,0 25px 70px #051c1499;isolation:isolate}.card:before{content:"";position:absolute;inset:9px;border:1px solid #bba16e80;pointer-events:none;z-index:-1;border-radius:2px}.card:not([hidden]){animation:rise .85s cubic-bezier(.2,.8,.3,1) both}.ornament{color:#a34d43;font-size:32px;line-height:1}.date{font:600 .8rem/1.5 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#79552f;margin:13px 0 19px}.card h1{font-size:clamp(2.2rem,8.7vw,3rem);letter-spacing:-.045em;font-weight:normal;line-height:1.07;margin:0 0 14px;color:#344a39}.card h1 em{color:#a34d43;font-weight:normal}.intro{font:1rem/1.6 system-ui,sans-serif;color:#624d3e;margin:0 auto 23px;max-width:320px}.plan{border-top:1px solid #bba16e66;border-bottom:1px solid #bba16e66;text-align:left}.stop{display:flex;gap:14px;align-items:center;padding:15px 3px}.stop+.stop{border-top:1px solid #bba16e44}.symbol{display:grid;place-items:center;width:50px;height:50px;flex:0 0 50px;background:#edddc2;border-radius:50%;font-size:26px}.stop h2{font-weight:normal;font-size:1.24rem;margin:0 0 5px;color:#344a39}.stop p{font:.88rem/1.4 system-ui,sans-serif;color:#6c5748;margin:0}.outro{margin:23px 0 8px;color:#a34d43;font-size:1.1rem;font-style:italic}.sign{margin:0;color:#624d3e;font-size:.95rem}
 [hidden]{display:none!important}@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}@media(max-width:350px){.card{padding:30px 18px 24px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.flake{display:none}}
+
+/* More comfortable mobile spacing and a simpler reading hierarchy. */
+main{width:min(100%,480px)}
+.card{padding:34px 26px 32px}
+.card h1{font-size:clamp(1.95rem,7.5vw,2.85rem);line-height:1.24;letter-spacing:0;margin:0 0 22px}
+.cover h1{line-height:1.18;letter-spacing:0}
+.date{letter-spacing:.075em;line-height:1.65;margin:12px 0 25px}
+.intro{font-size:1.05rem;line-height:1.65;margin:0 auto 28px;max-width:285px}
+.plan{display:grid;gap:12px;border:0}
+.stop{padding:18px 16px;border:1px solid #bba16e66;border-radius:12px;gap:14px;align-items:center;background:#fff8ea}
+.stop+.stop{border:1px solid #bba16e66}
+.stop>div{min-width:0;flex:1}
+.stop h2{font-size:1.25rem;line-height:1.35;margin:0 0 8px;letter-spacing:0}
+.stop p{font-size:.97rem;line-height:1.65;overflow-wrap:break-word}
+.outro{line-height:1.65;margin:27px 0 14px;font-size:1.1rem}
+.sign{line-height:1.6}
+@media(max-width:360px){.card{padding:30px 19px 25px}.stop{padding:14px 10px;gap:10px}.symbol{width:39px;height:39px;flex-basis:39px;font-size:21px}}
 </style></head><body><div class="lights" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div>
 <main>
 <section class="cover" id="cover"><button type="button" class="envelope-button" id="envelope" aria-label="Open your Christmas invitation"><span class="envelope" aria-hidden="true"><span class="letter">♥</span><span class="front"></span><span class="flap"></span><span class="seal">♥</span></span></button><h1>Heyyy <em>Taslima!</em></h1><p>I have a little Christmas plan for us.</p><button type="button" class="tap" id="open">Open your invitation</button></section>
-<section class="card" id="card" hidden tabindex="-1"><div class="ornament" aria-hidden="true">✦</div><p class="date">Christmas Eve · Thursday, December 24</p><h1>Our second<br><em>date?</em></h1><p class="intro">I was thinking we could get pasta for dinner and see the Christmas lights together in Forest Hills.</p><div class="plan"><section class="stop"><span class="symbol" aria-hidden="true">🍝</span><div><h2>Pasta dinner</h2><p>Something delicious, just the two of us</p></div></section><section class="stop"><span class="symbol" aria-hidden="true">🎄</span><div><h2>Christmas lights</h2><p>A little walk around Forest Hills</p></div></section></div><p class="outro">Let me know if Thursday works for youuu :)</p><p class="sign">Satya ♡</p></section>
+<section class="card" id="card" hidden tabindex="-1"><div class="ornament" aria-hidden="true">✦</div><p class="date">Thursday, December 24<br>Christmas Eve</p><h1>Heyyy Taslima!<br><em>Second date?</em></h1><p class="intro">Are you free for a little Christmas Eve date?</p><div class="plan"><section class="stop"><span class="symbol" aria-hidden="true">🍝</span><div><h2>Pasta dinner</h2><p>Portofino Ristorante<br>Forest Hills, NY</p></div></section><section class="stop"><span class="symbol" aria-hidden="true">🎄</span><div><h2>Christmas lights</h2><p>A walk around Forest Hills after dinner</p></div></section></div><p class="outro">Let me know if you're freeee :)</p><p class="sign">Satya ♡</p></section>
 <noscript><p>Thursday, December 24: Pasta dinner and Christmas lights in Forest Hills. Let me know if you're free!</p></noscript>
 </main>
 <script>
